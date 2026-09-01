@@ -1,0 +1,9 @@
+Customer Churn Prediction
+
+Customer churn occurs when a customer stops using a company's service.
+
+Common factors associated with churn include customer tenure, contract type,
+monthly charges, internet service, and additional services.
+
+Month-to-month customers generally have higher churn risk than customers
+with long-term contracts.
